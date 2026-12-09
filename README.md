@@ -1,5 +1,7 @@
 # Predicción de precios de gemas con Machine Learning
 
+[![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-green)](LICENSE)
+
 Proyecto final de la parte de Machine Learning de **Proyectos II** (2º de Ingeniería del Software, U-TAD), con el profesor Carl McBride Ellis.
 
 El objetivo es predecir el **precio de gemas de circonita cúbica** a partir de sus características físicas y de calidad. Es una competición de Kaggle de la clase, la [U-Tad Proyectos II 2026: Precios de gemas](https://www.kaggle.com/competitions/u-tad-proyectos-ii-2026-precios-de-gemas). La métrica es el **RMSE**. Quedé en el **puesto 10 de 61** participantes.
@@ -63,6 +65,10 @@ pip install pandas numpy matplotlib seaborn plotly scikit-learn jupyter
 ## Tecnologías
 
 Python · pandas · NumPy · matplotlib · seaborn · scikit-learn · Jupyter · Kaggle
+
+## Licencia
+
+Distribuido bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE).
 
 ## Autor
 
